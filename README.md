@@ -1,1 +1,4 @@
-# simple-interest-calculator
+LICENSE
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+simple-interest.sh
